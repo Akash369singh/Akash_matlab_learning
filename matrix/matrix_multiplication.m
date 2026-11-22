@@ -3,4 +3,4 @@ b = [2 4 ; 9 9]
 
 c = a*b   % multiplication of matrix a 
 
-d = a.*b   % element wise multiplication of matrix a and b
+d = a.*b   
