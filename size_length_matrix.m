@@ -9,7 +9,7 @@ d = size(x)    % row   and collum
 
 y = magic(5)
 
-k = size(y)    % row   and collum
+k = size(y)    
 
 
 
