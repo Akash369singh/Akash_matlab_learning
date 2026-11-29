@@ -5,7 +5,7 @@ b = [2,4;6,8]
 
 a*b     %  multiplication of matrix
 
-c = inv(b)    % inverse of b
+c = inv(b)    % inverse of b matrix
 
 d = a*c     % multiplication of a and inverse of b
  %   a*c = a/b   ;  c*a = a\b
