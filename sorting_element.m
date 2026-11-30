@@ -6,7 +6,7 @@ sort(a,'decend')      % decending order
 
 
 
-sort(a,2)         %row wise sorting
-sort(a,2)          %collum wise sorting 
+sort(a,2)     %row wise sorting
+sort(a,2)      %collum wise sorting 
 
 B = sort(a,2,'descend')
